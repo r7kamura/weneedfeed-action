@@ -32,13 +32,5 @@ jobs:
 
 ## Inputs
 
-### `base_url`
-
-- Base URL for weneedfeed.
-- required
-- example: `"https://user.github.io/repo"`
-
-### `schema_path`
-
-- Path to weneedfeed YAML schema file.
-- default: `"weneedfeed.yml"`
+- `base_url`: Required. Base URL for weneedfeed (e.g. `"https://user.github.io/repo"`).
+- `schema_path`: Path to weneedfeed YAML schema file. Defaults to `"weneedfeed.yml"`.
